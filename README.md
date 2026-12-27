@@ -4,16 +4,16 @@
 
 ### Multi-Model AI Comparison & Orchestration Studio
 
-[![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![Express 5](https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![Framer Motion](https://img.shields.io/badge/Framer%20Motion-Animations-0055FF?style=for-the-badge&logo=framer&logoColor=white)](https://motion.dev/)
-[![NVIDIA NIM](https://img.shields.io/badge/NVIDIA%20NIM-Streaming%20API-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://build.nvidia.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](./LICENSE)
+[![React 19](./assets/badges/react.svg)](https://react.dev/)
+[![Vite 8](./assets/badges/vite.svg)](https://vite.dev/)
+[![Express 5](./assets/badges/express.svg)](https://expressjs.com/)
+[![Framer Motion](./assets/badges/framer-motion.svg)](https://motion.dev/)
+[![NVIDIA NIM](./assets/badges/nvidia-nim.svg)](https://build.nvidia.com/)
+[![License: MIT](./assets/badges/license-mit.svg)](./LICENSE)
 
-[![GitHub Stars](https://img.shields.io/github/stars/PNMS2026/ai-arena?style=flat-square)](https://github.com/PNMS2026/ai-arena/stargazers)
-[![GitHub Issues](https://img.shields.io/github/issues/PNMS2026/ai-arena?style=flat-square)](https://github.com/PNMS2026/ai-arena/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/PNMS2026/ai-arena?style=flat-square)](https://github.com/PNMS2026/ai-arena/commits/main)
+[![GitHub Stars](https://badgen.net/github/stars/PNMS2026/ai-arena?icon=github&color=blue)](https://github.com/PNMS2026/ai-arena/stargazers)
+[![GitHub Issues](https://badgen.net/github/open-issues/PNMS2026/ai-arena?icon=github&color=orange)](https://github.com/PNMS2026/ai-arena/issues)
+[![Last Commit](https://badgen.net/github/last-commit/PNMS2026/ai-arena?icon=github&color=green)](https://github.com/PNMS2026/ai-arena/commits/main)
 
 **1 Boss + 9 Worker Models • Parallel SSE Streaming • Smart Vision Routing • Round-Robin Key Rotation • Quick Mode**
 
